@@ -1,4 +1,6 @@
 class Note:
+    """A note with a title, text and tags."""
+
     def __init__(self, title, text, tags):
         if not title.strip():
             raise ValueError("title is empty")
